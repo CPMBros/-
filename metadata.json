@@ -1,0 +1,6 @@
+{
+  "name": "مرآة — عكس الشاشة المباشر",
+  "description": "تطبيق عكس ومشاركة الشاشة المباشر عبر WebRTC مع خادم إشارات مدمج مجاني ودعم STUN من Google وMetered Open Relay TURN.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
